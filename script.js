@@ -3,7 +3,7 @@
 
 // Slide 8: grab it, change it
 const message = document.querySelector(".message");
-message.textContent = "JavaScript changed this sentence!";
+message.textContent = "Click add and Count!";
 message.classList.add("highlight");
 
 // Slide 11: a click counter
